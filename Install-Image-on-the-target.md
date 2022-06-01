@@ -45,9 +45,9 @@ Make sure to put the Board into [Maskrom Mode](http://opensource.rock-chips.com/
 $ cd tmp/deploy/images/iesy-rpx30-eva-mi
 ```
 ```
-$ ./upgrade_tool ef loader.bin
-$ ./upgrade_tool db loader.bin
-$ ./upgrade_tool wl 0 iesy-base-image-iesy-rpx30-eva-mi.wic
+$ sudo ./upgrade_tool ef loader.bin
+$ sudo ./upgrade_tool db loader.bin
+$ sudo ./upgrade_tool wl 0 iesy-base-image-iesy-rpx30-eva-mi.wic
 ```
 
 ## Flash Image to SD card
