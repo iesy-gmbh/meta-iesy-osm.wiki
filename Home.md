@@ -1,6 +1,6 @@
 # meta-iesy-osm
 
-Yocto BSP Layer providing support for [iesy Open Standard Module](https://www.iesy.com/en/open-standard-module) Hardware.
+Yocto BSP Layer providing support for [iesy Open Standard Module](https://www.iesy.com/en/products/modules/open-standard-module) Hardware.
 
 #### Supported configurations
 
