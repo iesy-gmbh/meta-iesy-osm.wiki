@@ -6,8 +6,8 @@ Yocto BSP Layer providing support for [iesy Open Standard Module](https://www.ie
 
 | Machine | OSM module | Evaluation Kit | Status |
 | ------ | ------ | ------ | ------ |
-| iesy-imx8mm-eva-mi | iesy i.MX8M Mini OSM-SF | iesy i.MX8M EVA-MI | Work in progress |
-| iesy-rpx30-eva-mi | iesy RPX30 OSM-SF | iesy RPX30 EVA-MI | Supported |
+| iesy-imx8mm-eva-mi | iesy i.MX8M Mini OSM-SF | iesy i.MX8M EVA-MI | Pending |
+| iesy-rpx30-eva-mi | iesy RPX30 OSM-SF | iesy RPX30 EVA-MI | Work in progress |
 
 ## Table of contents
 
