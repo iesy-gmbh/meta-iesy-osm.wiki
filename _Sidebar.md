@@ -6,7 +6,7 @@
 * [Quick Start Guide](https://github.com/iesy-gmbh/meta-iesy-osm/wiki#supported-configurations)
 * [[Demo Images]]
 
-### Working with the BSP
+### Working with Yocto
 
 * [[Preparation]]
 * [[Getting Started]]
