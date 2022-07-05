@@ -14,7 +14,7 @@ Yocto BSP Layer providing support for [iesy Open Standard Module](https://www.ie
 iesy provides instructions on how to get the hardware up and running.  
 There are also pre-comiled demo images allowing you to get started quickly.
 
-* [[Quick Start Guide]] (Please have a look at the table above)
+* Quick Start Guide (Please have a look at the table above)
 * [[Demo Images]]
 
 Further hardware specific documentation is also available on GitHub: [iesy-osm-hardware](https://github.com/iesy-gmbh/iesy-osm-hardware)
