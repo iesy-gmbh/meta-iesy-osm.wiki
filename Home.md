@@ -21,7 +21,7 @@ Further hardware specific documentation is also available on GitHub: [iesy-osm-h
 
 ## Table of contents
 
-### Working with the BSP
+### Working with Yocto
 
 * [[Preparation]]
 * [[Getting Started]]
