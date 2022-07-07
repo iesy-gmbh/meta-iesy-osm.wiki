@@ -32,3 +32,4 @@ Further hardware specific documentation is also available on GitHub: [iesy-osm-h
 ## Maintainers
 
 * Stefan Lellwitz `<lel@iesy.com>`
+* Christian Biermann `<bie@iesy.com>`
