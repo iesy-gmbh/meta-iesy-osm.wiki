@@ -25,7 +25,7 @@ Further hardware specific documentation is also available on GitHub: [iesy-osm-h
 
 * [[Preparation]]
 * [[Getting Started|Getting-Started-rpx30]]
-* [[Build Image]]
+* [[Build Image|Build-Image-(iesy-RPX30)]]
 * [[Install Image]]
 * [[Build SDK]]
 
