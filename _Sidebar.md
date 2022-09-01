@@ -6,7 +6,7 @@
 * [[Instructions|Home#supported-configurations]]
 * [[Demo Images]]
 
-### Working with Yocto
+### iesy RPX30 EVA-MI
 
 * [[Preparation]]
 * [[Getting Started|Getting-Started-(iesy-RPX30)]]
