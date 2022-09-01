@@ -9,7 +9,7 @@
 ### Working with Yocto
 
 * [[Preparation]]
-* [[Getting Started]]
-* [[Build Image]]
-* [[Install Image]]
+* [[Getting Started|Getting-Started-(iesy-RPX30)]]
+* [[Build Image|Build-Image-(iesy-RPX30)]]
+* [[Install Image|Install-Image-(iesy-RPX30)]]
 * [[Build SDK]]
