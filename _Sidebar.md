@@ -3,7 +3,7 @@
 
 ### Hardware startup
 
-* [Quick Start Guide](https://github.com/iesy-gmbh/meta-iesy-osm/wiki#supported-configurations)
+* [[Instructions|Home#supported-configurations]]
 * [[Demo Images]]
 
 ### Working with Yocto
