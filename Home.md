@@ -24,7 +24,7 @@ Further hardware specific documentation is also available on GitHub: [iesy-osm-h
 ### iesy RPX30 EVA-MI
 
 * [[Preparation]]
-* [[Getting Started|Getting-Started-rpx30]]
+* [[Getting Started|Getting-Started-(RPX30)]]
 * [[Build Image|Build-Image-(iesy-RPX30)]]
 * [[Install Image]]
 * [[Build SDK]]
