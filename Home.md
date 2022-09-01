@@ -21,7 +21,7 @@ Further hardware specific documentation is also available on GitHub: [iesy-osm-h
 
 ## Table of contents
 
-### Working with Yocto
+### Yocto for Eval Kit: iesy RPX30 EVA-MI
 
 * [[Preparation]]
 * [[Getting Started]]
