@@ -12,15 +12,8 @@ $ curl http://commondatastorage.googleapis.com/git-repo-downloads/repo > ~/bin/r
 $ chmod a+x ~/bin/repo
 $ PATH=${PATH}:~/bin
 ```
+
 Create your Project Directory and download the BSP:
-### For iesy i.MX8M (all):
-```
-$ mkdir imx-yocto-bsp
-$ cd imx-yocto-bsp
-$ repo init -u https://github.com/iesy-gmbh/yocto-bsp-manifest -b dunfell -m iesy-osm-imx8m.xml
-$ repo sync
-```  
-### For iesy RPX30:
 ```
 $ mkdir rk-yocto-bsp
 $ cd rk-yocto-bsp
