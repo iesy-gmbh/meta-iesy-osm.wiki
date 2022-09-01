@@ -3,7 +3,7 @@
 
 ### Hardware startup
 
-* [[Instructions|Home#supported-configurations]]
+* [[Instructions|Preparation#setup-your-build-host]]
 * [[Demo Images]]
 
 ### Working with Yocto
