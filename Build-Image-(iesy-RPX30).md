@@ -77,3 +77,13 @@ Build output is located in **`build_iesy-wayland/tmp/deploy/images/iesy-rpx30-ev
 | rootfs.img | rootfs |
 
 For a more detailed description of all these resources and boot mechanism on Rockchip SoC take a look at http://opensource.rock-chips.com/wiki_Boot_option
+
+### Image file format
+
+The resulted image (.wic) is a sparse image. See here for more information about sparse files: https://en.wikipedia.org/wiki/Sparse_file  
+You can verify this using the following command which prints the allocated file size:
+
+<pre>
+$ ls -lLhs tmp/deploy/images/iesy-rpx30-eva-mi/iesy-base-image-iesy-rpx30-eva-mi.wic
+<b>208M</b> -rw-rw-r-- 2 bitbake iesy <b>350M</b>  1. Sep 13:52 tmp/deploy/images/iesy-rpx30-eva-mi/iesy-base-image-iesy-rpx30-eva-mi.wic
+</pre>
