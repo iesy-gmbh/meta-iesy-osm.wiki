@@ -11,7 +11,7 @@ There are 3 predefined configurations available:
 **We strongly recommend using `iesy-wayland` distro when working with graphical content, as `iesy-x11` is only being provided for compatibility reasons and has not been fully tested.**
 
 Alternatively, you could also use the distributions and images provided by Poky or refer to the resources provided in the other BSP Layers. Or even build your own.  
-To retrieve a full list of all available Distros and Images run the following commands:
+To retrieve a full list of available Distros and Images run the following commands:
 ```
 $ printf "%s\n" sources/meta-*/conf/distro/*.conf sources/poky/meta-*/conf/distro/*.conf | awk -F/ '{print $NF}' | sed -e 's/\.conf$//'
 ```
@@ -34,11 +34,7 @@ and control XWayland via Weston configuration `/etc/xdg/weston/weston.ini` or En
 This example builds `iesy-base-image` using Distro `iesy-wayland`.  
 If you want to use a different Image or Distro, just replace them in the commands below.
 
-First we need to configure the Build Environment. This needs to be done whenever a new session is started.
-
-### For iesy i.MX8M (all):
-
-Setup your Build Environment running `setup-environment` script.  
+First we need to configure the Build Environment. This needs to be done whenever a new shell session is started.  
 Set MACHINE variable according to the values from [[this table|home#meta-iesy-osm]]:
 
 ```
@@ -56,30 +52,6 @@ Make sure to add meta-iesy-osm to your `bblayers.conf`.
 $ bitbake-layers add-layer ../sources/meta-iesy-osm
 ```
 
-### For iesy RPX30:
-
-Setup your Build Environment running `oe-init-build-env` script. 
-
-```
-$ source oe-init-build-env build_iesy-wayland
-```
-
-When running for the first time (new Build Directory is created), make sure to add all necessary Layers to your `bblayers.conf`. The simplest way would be to just use the predefined template file:
-
-```
-$ cp ../sources/meta-iesy-osm/conf/bblayers.conf.rpx30 conf/bblayers.conf
-```
-
-Set MACHINE and DISTRO variables in your `local.conf`:
-
-```
-$ sed -i 's/\(MACHINE ??= \)\(.*\)/\1"iesy-rpx30-eva-mi"/' conf/local.conf
-$ sed -i 's/\(DISTRO ?= \)\(.*\)/\1"iesy-wayland"/' conf/local.conf
-```
-
-<ins>Note</ins>: This only needs to be done for the first time when a new Build Directory is created.  
-You can also manually change that configuration later by editing `local.conf`.
-
 ## Start Build
 
 Once you have set up the Environment, build your image:
@@ -89,9 +61,7 @@ $ bitbake iesy-base-image
 
 ## Build Results
 
-Build output is located in **`build_iesy-wayland/tmp/deploy/images/`**...
-
-##### `/iesy-imx8mm-eva-mi`:
+Build output is located in **`build_iesy-wayland/tmp/deploy/images/iesy-imx8mm-eva-mi`**
 
 | File | Description |
 | ------ | ------ |
@@ -99,16 +69,3 @@ Build output is located in **`build_iesy-wayland/tmp/deploy/images/`**...
 | u-boot-spl.bin-iesy-imx8mm-eva-mi | U-Boot SPL |
 | u-boot-iesy-imx8mm-eva-mi.bin | U-Boot |
 | Image-iesy-imx8mm-eva-mi.bin | Kernel Image |
-
-##### `/iesy-rpx30-eva-mi`:
-
-| File | Description |
-| ------ | ------ |
-| iesy-base-image-iesy-rpx30-eva-mi.wic | Full Image |
-| idblock.img | Pre-Bootloader (IDBLoader) |
-| uboot.img | U-Boot |
-| trust.img | Trusted Firmware |
-| boot.img | Kernel / DTB |
-| rootfs.img | rootfs |
-
-For a more detailed description of these resources and boot mechanism on Rockchip SoC take a look at http://opensource.rock-chips.com/wiki_Boot_option
