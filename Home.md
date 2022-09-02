@@ -19,7 +19,7 @@ There are also pre-comiled demo images allowing you to get started quickly.
 
 Further hardware specific documentation is also available on GitHub: [iesy-osm-hardware](https://github.com/iesy-gmbh/iesy-osm-hardware)
 
-## Table of contents
+## Working with Yocto
 
 ### iesy RPX30 EVA-MI
 
