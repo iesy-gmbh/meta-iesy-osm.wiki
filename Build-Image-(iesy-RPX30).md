@@ -11,7 +11,7 @@ There are 3 predefined configurations available:
 **We strongly recommend using `iesy-wayland` distro when working with graphical content, as `iesy-x11` is only being provided for compatibility reasons and has not been fully tested.**
 
 Alternatively, you could also use the distributions and images provided by Poky or refer to the resources provided in the other BSP Layers. Or even build your own.  
-To retrieve a full list of all available Distros and Images run the following commands:
+To retrieve a full list of available Distros and Images run the following commands:
 ```
 $ printf "%s\n" sources/meta-*/conf/distro/*.conf sources/poky/meta-*/conf/distro/*.conf | awk -F/ '{print $NF}' | sed -e 's/\.conf$//'
 ```
