@@ -69,21 +69,18 @@ Build output is located in **`build_iesy-wayland/tmp/deploy/images/iesy-rpx30-ev
 
 | File | Description |
 | ------ | ------ |
-| iesy-base-image-iesy-rpx30-eva-mi.wic | Full Image |
+| iesy-base-image-iesy-rpx30-eva-mi.wic.gz | Full Image |
 | idblock.img | Pre-Bootloader (IDBLoader) |
 | uboot.img | U-Boot |
 | trust.img | Trusted Firmware |
 | boot.img | Kernel / DTB |
 | rootfs.img | rootfs |
 
-For a more detailed description of all these resources and boot mechanism on Rockchip SoC take a look at http://opensource.rock-chips.com/wiki_Boot_option
+For a more detailed description of all these resources and boot mechanism on Rockchip SoC take a look at http://opensource.rock-chips.com/wiki_Boot_option.
 
 ### Image file format
 
-The resulted image (.wic) is a sparse image. See here for more information about sparse files: https://en.wikipedia.org/wiki/Sparse_file  
-You can verify this using the following command which prints the allocated file size:
+The resulted image is created using some build system fragment called "Wic" (OpenEmbedded Image Creator). See here for more information: https://docs.yoctoproject.org/singleindex.html#creating-partitioned-images-using-wic  
+There are different [image formats](https://docs.yoctoproject.org/singleindex.html#term-IMAGE_FSTYPES) which are supported by the Yocto Project and provide specific capabilities, e.g. sparse file support (*.wic).
 
-<pre>
-$ ls -lLhs tmp/deploy/images/iesy-rpx30-eva-mi/iesy-base-image-iesy-rpx30-eva-mi.wic
-<b>208M</b> -rw-rw-r-- 2 bitbake iesy <b>350M</b>  1. Sep 13:52 tmp/deploy/images/iesy-rpx30-eva-mi/iesy-base-image-iesy-rpx30-eva-mi.wic
-</pre>
+However, the resulted image is compressed (.wic.gz) and can be flashed to the hardware as explained in the following chapters.
