@@ -30,4 +30,5 @@ There are also pre-comiled demo images allowing you to get started quickly.
 ## Maintainers
 
 * Stefan Lellwitz `<lel@iesy.com>`
+* Christian Biermann `<bie@iesy.com>`
 * Dominik Poggel `<pog@iesy.com>`
