@@ -46,7 +46,7 @@ When running for the very first time, you might be notified about the NXP EULA. 
 Running `setup-environment` for the first time will create a new Build Directory. If that has already been run previously for that particular Build Directory, it only prepares the environment, but leaves configuration untouched.  
 You can manually change that build configuration later by editing `local.conf`.
 
-Make sure to add meta-iesy-osm to your `bblayers.conf`.  
+Make sure to add _meta-iesy-osm_ to your `bblayers.conf`.  
 <ins>Note</ins>: This only needs to be done for the first time when a new Build Directory is created.
 ```
 $ bitbake-layers add-layer ../sources/meta-iesy-osm
@@ -69,3 +69,10 @@ Build output is located in **`build_iesy-wayland/tmp/deploy/images/iesy-imx8mm-e
 | u-boot-spl.bin-iesy-imx8mm-eva-mi | U-Boot SPL |
 | u-boot-iesy-imx8mm-eva-mi.bin | U-Boot |
 | Image-iesy-imx8mm-eva-mi.bin | Kernel Image |
+
+### Image file format
+
+The resulted image is created using some build system fragment called "Wic" (OpenEmbedded Image Creator). See here for more information: https://docs.yoctoproject.org/singleindex.html#creating-partitioned-images-using-wic  
+There are different [image formats](https://docs.yoctoproject.org/singleindex.html#term-IMAGE_FSTYPES) which are supported by the Yocto Project and provide specific capabilities, e.g. sparse file support (*.wic).
+
+However, the resulted image is compressed (.wic.gz) and can be flashed to the hardware as explained in the following chapters.
