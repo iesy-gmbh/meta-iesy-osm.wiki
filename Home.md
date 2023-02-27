@@ -27,6 +27,14 @@ There are also pre-comiled demo images allowing you to get started quickly.
 * [[Install Image|Install-Image-(iesy-RPX30)]]
 * [[Build SDK]]
 
+### iesy i.MX8M Mini EVA-MI
+
+* [[Preparation]]
+* [[Getting Started|Getting-Started-(iesy-i.MX8M)]]
+* [[Build Image|Build-Image-(iesy-i.MX8M)]]
+* [[Install Image|Install-Image-(iesy-i.MX8M)]]
+* [[Build SDK]]
+
 ## Maintainers
 
 * Stefan Lellwitz `<lel@iesy.com>`
