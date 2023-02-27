@@ -13,3 +13,11 @@
 * [[Build Image|Build-Image-(iesy-RPX30)]]
 * [[Install Image|Install-Image-(iesy-RPX30)]]
 * [[Build SDK]]
+
+### iesy i.MX8M Mini EVA-MI
+
+* [[Preparation]]
+* [[Getting Started|Getting-Started-(iesy-i.MX8M)]]
+* [[Build Image|Build-Image-(iesy-i.MX8M)]]
+* [[Install Image|Install-Image-(iesy-i.MX8M)]]
+* [[Build SDK]]
