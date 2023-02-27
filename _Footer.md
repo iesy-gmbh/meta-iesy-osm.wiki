@@ -1,1 +1,1 @@
-[[Home]] | [[Table of contents|Home#table-of-contents]] | [[Maintainers|Home#maintainers]] | Copyright © 2023 iesy GmbH
+[[Home]] | [[Working with Yocto|Home#working-with-yocto]] | [[Maintainers|Home#maintainers]] | Copyright © 2023 iesy GmbH
