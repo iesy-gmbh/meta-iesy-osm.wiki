@@ -10,14 +10,15 @@ Yocto BSP Layer providing support for [iesy Open Standard Module](https://www.ie
 | iesy RPX30 EVA-MI | V1.02 | iesy-rpx30-eva-mi | [Quick Start Guide V1.02](https://upload.iesy.com/s/fe5RndKy8ipqR4t)| Supported |
 | iesy i.MX8M Mini EVA-MI | V1.00 | iesy-imx8mm-eva-mi | | WIP |
 
-### Supported functionality
+### Supported functions
 
 <details>
-  <summary>iesy RPX30 EVA-MI V1.01</summary>
+  <summary>OSM functions</summary>
 
-|  |  |  |  |  |
+| OSM Function | Application | iesy RPX30 EVA-MI | iesy i.MX8M Mini EVA-MI |  |
 | ------ | ------ | ------ | ------ | ------ |
-|  |  |  |  |  |
+| ADC |  |  |  |  |
+| ADC |  |  |  |  |
 
 </details>
 
