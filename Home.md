@@ -12,33 +12,511 @@ Yocto BSP Layer providing support for [iesy Open Standard Module](https://www.ie
 
 ### Supported functions
 
-<details>
-  <summary>OSM functions</summary>
 
-| OSM Function | Application | iesy RPX30 EVA-MI | iesy i.MX8M Mini EVA-MI |  |
-| ------ | ------ | ------ | ------ | ------ |
-| ADC |  |  |  |  |
-| ADC |  |  |  |  |
+
+<details>
+  <summary>Eval Kit functions (click to expand)</summary>
+
+<table>
+    <thead>
+        <tr>
+            <th>OSM Function</th>
+            <th>OSM Size</th>
+            <th>Application</th>
+            <th colspan=3 rowspan=2>iesy RPX30 EVA-MI</th>
+            <th>iesy i.MX8M Mini EVA-MI</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td colspan=3></td>
+            <td><b>V1.01</b></td>
+            <td><b>V1.02<b></td>
+            <td><b>V2<b></td>
+            <td><b>V1.00<b></td>
+        </tr>
+        <tr>
+            <td>ADC</td>
+            <td>Size-0</td>
+            <td>Header (2x)</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td rowspan=2>ETH A</td>
+            <td rowspan=2>Size-0</td>
+            <td>100M RMII</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>1G RGMII</td>
+            <td>?</td>
+            <td>-</td>
+            <td>-</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>USB A</td>
+            <td>Size-0</td>
+            <td>USB 2.0 Micro</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>USB B</td>
+            <td>Size-0</td>
+            <td>USB 2.0 Host</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>UART A</td>
+            <td>Size-0</td>
+            <td>mikroBus; Header</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>UART B</td>
+            <td>Size-0</td>
+            <td>M.2 E-Key; Header</td>
+            <td>?</td>
+            <td>-</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>UART C, D</td>
+            <td>Size-0</td>
+            <td>Header</td>
+            <td>?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>UART Console</td>
+            <td>Size-0</td>
+            <td>USB 2.0 Micro</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Communication Area</td>
+            <td>Size-0</td>
+            <td>Antenna U.FL</td>
+            <td>?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>GPIO A, B</td>
+            <td>Size-0</td>
+            <td>Dedicated; Header</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>SPI A</td>
+            <td>Size-0</td>
+            <td>Acceleration Sensor</td>
+            <td>?</td>
+            <td>-</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>SPI B</td>
+            <td>Size-0</td>
+            <td>mikroBus</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>SDIO A</td>
+            <td>Size-0</td>
+            <td>microSD</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>SDIO B</td>
+            <td>Size-0</td>
+            <td>M.2 E-Key</td>
+            <td>?</td>
+            <td>-</td>
+            <td>-</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>I2C A, B</td>
+            <td>Size-0</td>
+            <td>mikroBus, EEPROM, Temperature sensor</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>I2S A</td>
+            <td>Size-0</td>
+            <td>Audio Microphone, Speaker</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>I2S B</td>
+            <td>Size-0</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>JTAG</td>
+            <td>Size-0</td>
+            <td>Debug</td>
+            <td>?</td>
+            <td>-</td>
+            <td>-</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>CAN A, B</td>
+            <td>Size-0</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>PWM [5:0]</td>
+            <td>Size-0</td>
+            <td>Header</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan=4>ETH B</td>
+            <td rowspan=4>Size-S</td>
+            <td>100M MII</td>
+            <td>?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>100M RMII</td>
+            <td>?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>1G RGMII</td>
+            <td>?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>1G SGMII</td>
+            <td>?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>USB C</td>
+            <td>Size-S</td>
+            <td>USB Hub to USB 3.0 Host + M.2 AKey + M.2 E-Key</td>
+            <td>?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>GPIO C</td>
+            <td>Size-S</td>
+            <td>Header</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>RGB 18bit</td>
+            <td>Size-S</td>
+            <td>Header</td>
+            <td>?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td rowspan=2>DSI</td>
+            <td rowspan=2>Size-S</td>
+            <td>2 lanes to HDMI</td>
+            <td>?</td>
+            <td></td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>4 lanes to HDMI</td>
+            <td>?</td>
+            <td>-</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan=2>CSI</td>
+            <td rowspan=2>Size-S</td>
+            <td>2 lanes to Camera</td>
+            <td>on request</td>
+            <td>on request</td>
+            <td>on request</td>
+            <td>on request</td>
+        </tr>
+        <tr>
+            <td>4 lanes to Camera</td>
+            <td>on request</td>
+            <td>on request</td>
+            <td>on request</td>
+            <td>on request</td>
+        </tr>
+        <tr>
+            <td>PCIe A</td>
+            <td>Size-S</td>
+            <td>M.2 A-Key</td>
+            <td>?</td>
+            <td>-</td>
+            <td>-</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan=4>ETH C</td>
+            <td rowspan=4>Size-M</td>
+            <td>100M MII</td>
+            <td>?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>100M RMII</td>
+            <td>?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>1G RGMII</td>
+            <td>?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>1G SGMII</td>
+            <td>?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>USB D</td>
+            <td>Size-M</td>
+            <td>USB 3.0 Host</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>GPIO D</td>
+            <td>Size-M</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>SPI C</td>
+            <td>Size-M</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>eDP A</td>
+            <td>Size-M</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>eDP B</td>
+            <td>Size-M</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>UFS</td>
+            <td>Size-M</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>PCIe B</td>
+            <td>Size-M</td>
+            <td>M.2 M-Key</td>
+            <td>?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td rowspan=4>ETH D</td>
+            <td rowspan=4>Size-L</td>
+            <td>100M MII</td>
+            <td></td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>100M RMII</td>
+            <td></td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>1G RGMII</td>
+            <td></td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>1G SGMII</td>
+            <td></td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td rowspan=4>ETH E</td>
+            <td rowspan=4>Size-L</td>
+            <td>100M MII</td>
+            <td></td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>100M RMII</td>
+            <td></td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>1G RGMII</td>
+            <td></td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>1G SGMII</td>
+            <td></td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>LVDS A</td>
+            <td>Size-L</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>LVDS B</td>
+            <td>Size-L</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>PCIe C</td>
+            <td rowspan=2>Size-L</td>
+            <td rowspan=2>PCIe Socket x8</td>
+            <td></td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>PCIe D</td>
+            <td></td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+    </tbody>
+</table>
 
 </details>
 
 <details>
-  <summary>iesy RPX30 EVA-MI V1.02</summary>
-
-|  |  |  |  |  |
-| ------ | ------ | ------ | ------ | ------ |
-|  |  |  |  |  |
+  <summary>Module functions (click to expand)</summary>
 
 </details>
 
-<details>
-  <summary>iesy i.MX8M Mini EVA-MI V1.00</summary>
-
-|  |  |  |  |  |
-| ------ | ------ | ------ | ------ | ------ |
-|  |  |  |  |  |
-
-</details>
 
 ### Hardware startup
 
