@@ -19,6 +19,6 @@ $ sudo ./upgrade_tool wl 0 iesy-base-image-iesy-rpx30-eva-mi.wic
 $ cd tmp/deploy/images/iesy-rpx30-eva-mi
 ```
 ```
-$ gunzip -c iesy-base-image-iesy-rpx30-eva-mi.wic.gz | sudo dd of=/dev/sdX bs=1M status=progress conv=sparse
+$ gunzip -c iesy-base-image-iesy-rpx30-eva-mi.wic.gz | sudo dd of=/dev/sdX bs=1M status=progress conv=fsync
 ```
 (Replace `/dev/sdX` with the actual device name of your SD card)
