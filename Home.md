@@ -281,14 +281,14 @@ Yocto BSP Layer providing support for [iesy Open Standard Module](https://www.ie
             <td rowspan=2>DSI</td>
             <td rowspan=2>Size-S</td>
             <td>2 lanes to HDMI</td>
-            <td>?</td>
+            <td>-</td>
             <td></td>
             <td>-</td>
             <td>-</td>
         </tr>
         <tr>
             <td>4 lanes to HDMI</td>
-            <td>?</td>
+            <td>-</td>
             <td>-</td>
             <td></td>
             <td></td>
