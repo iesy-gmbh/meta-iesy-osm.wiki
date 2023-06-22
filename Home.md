@@ -4,11 +4,11 @@ Yocto BSP Layer providing support for [iesy Open Standard Module](https://www.ie
 
 ### Supported configurations
 
-| Evaluation Kit | Revision | Machine | Instructions | Status |
+| Evaluation Kit | Revision | Machine | Documentation | Status |
 | ------ | ------ | ------ | ------ | ------ |
-| iesy RPX30 EVA-MI | V1.01 | iesy-rpx30-eva-mi | [Quick Start Guide V1.01](https://upload.iesy.com/s/fyMaoaQtRfPoxXC)| Supported |
-| iesy RPX30 EVA-MI | V1.02 | iesy-rpx30-eva-mi | [Quick Start Guide V1.02](https://upload.iesy.com/s/fe5RndKy8ipqR4t)| Supported |
-| iesy i.MX8M Mini EVA-MI | V1.00 | iesy-imx8mm-eva-mi | [Quick Start Guide V1.00](https://upload.iesy.com/s/ipJmAmrxas2iQSB) | WIP |
+| iesy RPX30 EVA-MI | V1.01 | iesy-rpx30-eva-mi | [Quick Start Guide, Errata Sheet, Manual, etc.](https://news.iesy.com/en/iesy-repository-iesy-rpx30-eva-mi)| Supported |
+| iesy RPX30 EVA-MI | V1.02 | iesy-rpx30-eva-mi | [Quick Start Guide, Errata Sheet, Manual, etc.](https://news.iesy.com/en/iesy-repository-iesy-rpx30-eva-mi)| Supported |
+| iesy i.MX8M Mini EVA-MI | V1.00 | iesy-imx8mm-eva-mi | [Quick Start Guide, Errata Sheet, Manual, etc.](https://www.iesy.com/produkte/module/open-standard-module/eval-kit-iesy-imx8m-eva-mi) | WIP |
 
 ### Supported functions
 
@@ -164,8 +164,8 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>I2S A</td>
             <td>Size-0</td>
             <td>Audio Microphone, Speaker</td>
-            <td>Supported</td>
-            <td>Supported</td>
+            <td>issue (*)</td>
+            <td>issue (*)</td>
             <td></td>
         </tr>
         <tr>
@@ -316,9 +316,9 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>USB D</td>
             <td>Size-M</td>
             <td>USB 3.0 Host</td>
-            <td></td>
-            <td></td>
-            <td></td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
         </tr>
         <tr>
             <td>GPIO D</td>
@@ -453,6 +453,8 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
     </tbody>
 </table>
 
+* Please
+
 </details>
 
 ### Hardware startup
@@ -460,7 +462,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
 iesy provides instructions on how to get the hardware up and running.  
 There are also pre-comiled demo images allowing you to get started quickly.
 
-* Quick Start Guide (see table above)
+* Documentation (see table above)
 * [[Demo Images]]
 
 ## Working with Yocto
