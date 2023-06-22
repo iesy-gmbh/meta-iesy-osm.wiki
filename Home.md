@@ -38,16 +38,16 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>ADC</td>
             <td>Size-0</td>
             <td>Header (2x)</td>
-            <td>Supported</td>
-            <td>Supported</td>
+            <td>supported</td>
+            <td>supported</td>
             <td>-</td>
         </tr>
         <tr>
             <td rowspan=2>ETH A</td>
             <td rowspan=2>Size-0</td>
             <td>100M RMII</td>
-            <td>Supported</td>
-            <td>Supported</td>
+            <td>supported</td>
+            <td>supported</td>
             <td>-</td>
         </tr>
         <tr>
@@ -60,24 +60,24 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>USB A</td>
             <td>Size-0</td>
             <td>USB 2.0 Micro</td>
-            <td>Supported</td>
-            <td>Supported</td>
-            <td>Supported</td>
+            <td>supported</td>
+            <td>supported</td>
+            <td>supported</td>
         </tr>
         <tr>
             <td>USB B</td>
             <td>Size-0</td>
             <td>USB 2.0 Host</td>
-            <td>Supported</td>
-            <td>Supported</td>
-            <td>Supported</td>
+            <td>supported</td>
+            <td>supported</td>
+            <td>supported</td>
         </tr>
         <tr>
             <td>UART A</td>
             <td>Size-0</td>
             <td>mikroBus; Header</td>
-            <td>Supported</td>
-            <td>Supported</td>
+            <td>supported</td>
+            <td>supported</td>
             <td></td>
         </tr>
         <tr>
@@ -100,8 +100,8 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>UART Console</td>
             <td>Size-0</td>
             <td>USB 2.0 Micro</td>
-            <td>Supported</td>
-            <td>Supported</td>
+            <td>supported</td>
+            <td>supported</td>
             <td></td>
         </tr>
         <tr>
@@ -116,8 +116,8 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>GPIO A, B</td>
             <td>Size-0</td>
             <td>Dedicated; Header</td>
-            <td>Supported</td>
-            <td>Supported</td>
+            <td>supported</td>
+            <td>supported</td>
             <td></td>
         </tr>
         <tr>
@@ -132,16 +132,16 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>SPI B</td>
             <td>Size-0</td>
             <td>mikroBus</td>
-            <td>Supported</td>
-            <td>Supported</td>
+            <td>supported</td>
+            <td>supported</td>
             <td></td>
         </tr>
         <tr>
             <td>SDIO A</td>
             <td>Size-0</td>
             <td>microSD</td>
-            <td>Supported</td>
-            <td>Supported</td>
+            <td>supported</td>
+            <td>supported</td>
             <td></td>
         </tr>
         <tr>
@@ -156,8 +156,8 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>I2C A, B</td>
             <td>Size-0</td>
             <td>mikroBus, EEPROM, Temperature sensor</td>
-            <td>Supported</td>
-            <td>Supported</td>
+            <td>supported</td>
+            <td>supported</td>
             <td></td>
         </tr>
         <tr>
@@ -196,8 +196,8 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>PWM [5:0]</td>
             <td>Size-0</td>
             <td>Header</td>
-            <td>Supported</td>
-            <td>Supported</td>
+            <td>supported</td>
+            <td>supported</td>
             <td></td>
         </tr>
         <tr>
@@ -238,8 +238,8 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>GPIO C</td>
             <td>Size-S</td>
             <td>Header</td>
-            <td>Supported</td>
-            <td>Supported</td>
+            <td>supported</td>
+            <td>supported</td>
             <td></td>
         </tr>
         <tr>
@@ -255,7 +255,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td rowspan=2>Size-S</td>
             <td>2 lanes to HDMI</td>
             <td>-</td>
-            <td>Supported</td>
+            <td>supported</td>
             <td>-</td>
         </tr>
         <tr>
@@ -453,7 +453,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
     </tbody>
 </table>
 
-* Please
+\* see Errata Sheet 
 
 </details>
 
