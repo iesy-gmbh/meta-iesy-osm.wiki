@@ -8,7 +8,7 @@ Yocto BSP Layer providing support for [iesy Open Standard Module](https://www.ie
 | ------ | ------ | ------ | ------ | ------ |
 | iesy RPX30 EVA-MI | V1.01 | iesy-rpx30-eva-mi | [Quick Start Guide, Errata Sheet, Manual, etc.](https://news.iesy.com/en/iesy-repository-iesy-rpx30-eva-mi)| Supported |
 | iesy RPX30 EVA-MI | V1.02 | iesy-rpx30-eva-mi | [Quick Start Guide, Errata Sheet, Manual, etc.](https://news.iesy.com/en/iesy-repository-iesy-rpx30-eva-mi)| Supported |
-| iesy i.MX8M Mini EVA-MI | V1.00 | iesy-imx8mm-eva-mi | [Quick Start Guide, Errata Sheet, Manual, etc.](https://www.iesy.com/produkte/module/open-standard-module/eval-kit-iesy-imx8m-eva-mi) | WIP |
+| iesy i.MX8M Mini EVA-MI | V1.00 | iesy-imx8mm-eva-mi | [Quick Start Guide, Errata Sheet, Manual, etc.](https://news.iesy.com/en/iesy-repository-iesy-i.mx8m-mini-eva-mi) | WIP |
 
 ### Supported functions
 
