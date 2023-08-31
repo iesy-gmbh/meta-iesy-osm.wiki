@@ -126,7 +126,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>Acceleration Sensor</td>
             <td>-</td>
             <td>-</td>
-            <td>WIP</td>
+            <td>supported</td>
         </tr>
         <tr>
             <td>SPI B</td>
@@ -150,7 +150,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>M.2 E-Key</td>
             <td>-</td>
             <td>-</td>
-            <td></td>
+            <td>WIP</td>
         </tr>
         <tr>
             <td>I2C A, B</td>
@@ -166,7 +166,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>Audio Microphone, Speaker</td>
             <td>issue (*)</td>
             <td>issue (*)</td>
-            <td></td>
+            <td>supported</td>
         </tr>
         <tr>
             <td>I2S B</td>
@@ -284,7 +284,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>M.2 A-Key</td>
             <td>-</td>
             <td>-</td>
-            <td></td>
+            <td>supported</td>
         </tr>
         <tr>
             <td rowspan=4>ETH C</td>
