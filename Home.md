@@ -150,7 +150,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>M.2 E-Key</td>
             <td>-</td>
             <td>-</td>
-            <td>WIP</td>
+            <td>supported</td>
         </tr>
         <tr>
             <td>I2C A, B</td>
@@ -262,7 +262,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>4 lanes to HDMI</td>
             <td>-</td>
             <td>-</td>
-            <td>WIP</td>
+            <td>supported</td>
         </tr>
         <tr>
             <td rowspan=2>CSI</td>
