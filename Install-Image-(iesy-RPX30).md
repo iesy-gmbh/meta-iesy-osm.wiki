@@ -1,6 +1,6 @@
 ## Flash Image (eMMC)
 
-We are using [Linux Upgrade Tool](https://opensource.rock-chips.com/wiki_Upgradetool) provided by Rockchip. Alternatively you can use one of the other tools mentioned [here](http://opensource.rock-chips.com/wiki_Tools).  
+We are using [Linux Upgrade Tool](https://github.com/rockchip-linux/rkbin/tree/master/tools) provided by Rockchip. Alternatively you can use one of the other tools mentioned [here](http://opensource.rock-chips.com/wiki_Tools).  
 Make sure to put the Board into [Maskrom Mode](http://opensource.rock-chips.com/wiki_Rockusb) first. (see [[Quick Start Guide|Home#supported-configurations]])
 
 Then run `upgrade_tool` to flash the image.
