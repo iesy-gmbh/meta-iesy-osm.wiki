@@ -35,4 +35,4 @@ $ mmc erase 0 0xe90000
 ```
 
 ### other
-Should the PX30 be unable to load even U-Boot, but still does not enter MaskROM mode, you can skip the eMMC in the boot process as described in the errata sheet (3.1).
+Should the PX30 be unable to load even U-Boot, but still does not enter MaskROM mode, you can skip the eMMC in the boot process as described in the errata sheet (3.1) (see [[Errata Sheet|Home#supported-configurations]])
