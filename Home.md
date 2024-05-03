@@ -6,10 +6,10 @@ Yocto BSP Layer providing support for [iesy Open Standard Module](https://www.ie
 
 | Evaluation Kit | Revision | Machine | Documentation | Status |
 | ------ | ------ | ------ | ------ | ------ |
-| iesy RPX30 EVA-MI | V1.01 | iesy-rpx30-eva-mi-v1 | [Quick Start Guide, Errata Sheet, Manual, etc.](https://news.iesy.com/en/iesy-repository-iesy-rpx30-eva-mi)| supported |
-| iesy RPX30 EVA-MI | V1.02 | iesy-rpx30-eva-mi-v1 | [Quick Start Guide, Errata Sheet, Manual, etc.](https://news.iesy.com/en/iesy-repository-iesy-rpx30-eva-mi)| supported |
+| iesy RPX30 EVA-MI | V1.01 | iesy-rpx30-eva-mi-v1 | [Quick Start Guide](https://upload.iesy.com/s/fyMaoaQtRfPoxXC), [Errata Sheet](https://upload.iesy.com/s/gSCFCQgeFAsLyeb), [User Manual](https://upload.iesy.com/s/am8B44C2WrMpxi5)| supported |
+| iesy RPX30 EVA-MI | V1.02 | iesy-rpx30-eva-mi-v1 | [Quick Start Guide](https://upload.iesy.com/s/fe5RndKy8ipqR4t), [Errata Sheet](https://upload.iesy.com/s/W434jHgNi2EkREQ), [User Manual](https://upload.iesy.com/s/am8B44C2WrMpxi5) | supported |
 | iesy RPX30 EVA-MI | V2.00 | iesy-rpx30-eva-mi-v2 | | supported |
-| iesy i.MX8M Mini EVA-MI | V1.00 | iesy-imx8mm-eva-mi-v1 | [Quick Start Guide, Errata Sheet, Manual, etc.](https://news.iesy.com/en/iesy-repository-iesy-i.mx8m-mini-eva-mi) | supported |
+| iesy i.MX8M Mini EVA-MI | V1.00 | iesy-imx8mm-eva-mi-v1 | [Quick Start Guide](https://upload.iesy.com/s/CzCwaX9bNWeECgj), [Errata Sheet](https://upload.iesy.com/s/LgCRokrXJL9ysqt), [User Manual](https://upload.iesy.com/s/KdLCaS9LpeQizT2) | supported |
 | iesy AM62xx EVA-MI | | iesy-am62xx-eva-mi | | WIP |
 
 ### Supported functions
