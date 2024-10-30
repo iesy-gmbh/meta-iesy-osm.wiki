@@ -67,8 +67,8 @@ Build output is located in **`build_iesy-wayland/tmp/deploy/images/iesy-imx93-ev
 | ------ | ------ |
 | iesy-base-image-iesy-imx93-eva-mi.rootfs.wic.gz | Full Image |
 | u-boot-spl.bin-iesy-imx8mm-eva-mi | U-Boot SPL |
-| u-boot-iesy-imx8mm-eva-mi.bin | U-Boot |
-| Image-iesy-imx8mm-eva-mi.bin | Kernel Image |
+| u-boot-iesy-imx93-eva-mi.bin | U-Boot |
+| Image-iesy-imx93-eva-mi.bin | Kernel Image |
 
 ### Image file format
 
