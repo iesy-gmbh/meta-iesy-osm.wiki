@@ -338,7 +338,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>on request</td>
             <td>on request</td>
             <td>on request</td>
-            <td>supported</td>
+            <td>on request</td>
             <td>WIP</td>
         </tr>
         <tr>
