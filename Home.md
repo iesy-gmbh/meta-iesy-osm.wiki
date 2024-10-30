@@ -542,6 +542,14 @@ There are also pre-comiled demo images allowing you to get started quickly.
 * [[Install Image|Install-Image-(iesy-i.MX8M)]]
 * [[Build SDK]]
 
+### iesy i.MX93 EVA-MI
+
+* [[Preparation]]
+* [[Getting Started|Getting-Started-(iesy-i.MX93)]]
+* [[Build Image|Build-Image-(iesy-i.MX93)]]
+* [[Install Image|Install-Image-(iesy-i.MX93)]]
+* [[Build SDK]]
+
 ## Maintainers
 
 * Stefan Lellwitz `<lel@iesy.com>`
