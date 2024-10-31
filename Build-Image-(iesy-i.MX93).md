@@ -46,9 +46,11 @@ When running for the very first time, you might be notified about the NXP EULA. 
 Running `setup-environment` for the first time will create a new Build Directory. If that has already been run previously for that particular Build Directory, it only prepares the environment, but leaves configuration untouched.  
 You can manually change that build configuration later by editing `local.conf`.
 
-Make sure to add _meta-iesy-osm_ to your `bblayers.conf`.  
+Make sure to add _meta-openembedded/meta-oe_, _meta-freescale_ and _meta-iesy-osm_ to your `bblayers.conf`.  
 <ins>Note</ins>: This only needs to be done for the first time when a new Build Directory is created.
 ```
+$ bitbake-layers add-layer ../sources/meta-openembedded/meta-oe
+$ bitbake-layers add-layer ../sources/meta-freescale
 $ bitbake-layers add-layer ../sources/meta-iesy-osm
 ```
 
