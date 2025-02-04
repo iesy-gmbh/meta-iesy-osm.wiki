@@ -610,6 +610,14 @@ There are also pre-comiled demo images allowing you to get started quickly.
 * [[Install Image|Install-Image-(iesy-i.MX93)]]
 * [[Build SDK]]
 
+### iesy AM62XX EVA-MI
+* [[Preparation]]
+* [[Getting Started|Getting-Started-(iesy-AM62XX)]]
+* [[Build Image|Build-Image-(iesy-AM62XX)]]
+* [[Install Image|Install-Image-(iesy-AM62XX)]]
+* [[Build SDK]]
+
+
 ## Maintainers
 
 * Stefan Lellwitz `<lel@iesy.com>`
