@@ -34,4 +34,36 @@ $ bitbake iesy-base-image
 
 The output files are located in build_iesy-wayland/deploy-ti/, you need tiboot3.bin, tispl.bin and u-boot.img.
 
-To put the board in download mode, boot it without any bootable device or by pressing the Recovery-Button on power on.
+To put the board in download mode, boot it without any bootable device or by pressing the Recovery-Button on power on. Connect the USB A to your host.
+
+Check for the device:
+```
+$ sudo dfu-util -l
+```
+
+You should see this on your console:
+```
+Found DFU: [0451:6165] ver=0200, devnum=14, cfg=1, intf=0, path="1-1.1", alt=1, name="SocId", serial="01.00.00.00"
+Found DFU: [0451:6165] ver=0200, devnum=14, cfg=1, intf=0, path="1-1.1", alt=0, name="bootloader", serial="01.00.00.00"
+```
+
+Now you can flash the bootfiles into RAM:
+```
+$ sudo dfu-util -R -a bootloader -D tiboot3.bin
+```
+wait for the board to restart
+```
+$ sudo dfu-util -R -a tispl.bin -D tispl.bin
+$ sudo dfu-util -R -a u-boot.img -D u-boot.img
+```
+On the target, stop the autoboot by pressing any key. Set the environment for flashing the image:
+```
+=> setenv dfu_alt_info ${dfu_alt_info_raw}
+=> dfu 0 mmc 0
+```
+The second 0 specifies the mmc-device. If you wish to flash the SD-Card, change to 1.
+
+Flash the entire image that you have build previously to changing the UBOOT_MACHINE variable
+```
+$ sudo dfu-util -a rawemmc -D iesy-base-image-iesy-am62xx-eva-mi.wic
+```
