@@ -30,6 +30,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <th colspan=3 rowspan=2>iesy RPX30 EVA-MI</th>
             <th>iesy i.MX8M Mini EVA-MI</th>
             <th>iesy i.MX93 EVA-MI</th>
+            <th>iesy AM62XX EVA-MI</th>
         </tr>
     </thead>
     <tbody>
@@ -39,7 +40,8 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td><b>V1.02<b></td>
             <td><b>V2.00<b></td>
             <td><b>V1.00<b></td>
-            <td><b></b></td>
+            <td><b>V1.00<b></td>
+            <td><b>V1.00<b></td>
         </tr>
         <tr>
             <td>ADC</td>
@@ -50,6 +52,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>supported</td>
             <td>-</td>
             <td>supported</td>
+            <td>-</td>
         </tr>
         <tr>
             <td rowspan=2>ETH A</td>
@@ -68,11 +71,13 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>supported</td>
             <td>supported</td>
+            <td>supported</td>
         </tr>
         <tr>
             <td>USB A</td>
             <td>Size-0</td>
             <td>USB 2.0 Micro</td>
+            <td>supported</td>
             <td>supported</td>
             <td>supported</td>
             <td>supported</td>
@@ -88,11 +93,13 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>supported</td>
             <td>supported</td>
             <td>supported</td>
+            <td>supported</td>
         </tr>
         <tr>
             <td>UART A</td>
             <td>Size-0</td>
             <td>mikroBus; Header</td>
+            <td>supported</td>
             <td>supported</td>
             <td>supported</td>
             <td>supported</td>
@@ -108,11 +115,24 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>supported</td>
             <td>supported</td>
+            <td>WIP</td>
         </tr>
         <tr>
-            <td>UART C, D</td>
+            <td>UART C</td>
             <td>Size-0</td>
             <td>Header</td>
+            <td>-</td>
+            <td>-</td>
+            <td>supported</td>
+            <td>-</td>
+            <td>supported</td>
+            <td>
+        </tr>
+        <tr>
+            <td>UART D</td>
+            <td>Size-0</td>
+            <td>Header</td>
+            <td>-</td>
             <td>-</td>
             <td>-</td>
             <td>-</td>
@@ -128,11 +148,13 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>supported</td>
             <td>supported</td>
             <td>supported</td>
+            <td>supported</td>
         </tr>
         <tr>
             <td>Communication Area</td>
             <td>Size-0</td>
             <td>Antenna U.FL</td>
+            <td>-</td>
             <td>-</td>
             <td>-</td>
             <td>-</td>
@@ -148,6 +170,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>supported</td>
             <td>supported</td>
             <td>supported</td>
+            <td>supported</td>
         </tr>
         <tr>
             <td>SPI A</td>
@@ -155,6 +178,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>Acceleration Sensor</td>
             <td>-</td>
             <td>-</td>
+            <td>supported</td>
             <td>supported</td>
             <td>supported</td>
             <td>supported</td>
@@ -168,11 +192,13 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>supported</td>
             <td>supported</td>
             <td>-</td>
+            <td>supported</td>
         </tr>
         <tr>
             <td>SDIO A</td>
             <td>Size-0</td>
             <td>microSD</td>
+            <td>supported</td>
             <td>supported</td>
             <td>supported</td>
             <td>supported</td>
@@ -188,11 +214,13 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>supported</td>
             <td>supported</td>
+            <td>WIP</td>
         </tr>
         <tr>
             <td>I2C A, B</td>
             <td>Size-0</td>
             <td>mikroBus, EEPROM, Temperature sensor</td>
+            <td>supported</td>
             <td>supported</td>
             <td>supported</td>
             <td>supported</td>
@@ -208,10 +236,12 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>supported</td>
             <td>supported</td>
             <td>supported</td>
+            <td>WIP</td>
         </tr>
         <tr>
             <td>I2S B</td>
             <td>Size-0</td>
+            <td>-</td>
             <td>-</td>
             <td>-</td>
             <td>-</td>
@@ -228,6 +258,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td></td>
             <td></td>
+            <td></td>
         </tr>
         <tr>
             <td>CAN A, B</td>
@@ -237,6 +268,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>-</td>
             <td>-</td>
+            <td>WIP</td>
             <td>WIP</td>
         </tr>
         <tr>
@@ -248,11 +280,13 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>supported</td>
             <td>supported</td>
             <td>supported</td>
+            <td></td>
         </tr>
         <tr>
             <td rowspan=4>ETH B</td>
             <td rowspan=4>Size-S</td>
             <td>100M MII</td>
+            <td>-</td>
             <td>-</td>
             <td>-</td>
             <td>-</td>
@@ -266,6 +300,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>-</td>
             <td>-</td>
+            <td>-</td>
         </tr>
         <tr>
             <td>1G RGMII</td>
@@ -274,9 +309,11 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>-</td>
             <td>supported</td>
+            <td>supported</td>
         </tr>
         <tr>
             <td>1G SGMII</td>
+            <td>-</td>
             <td>-</td>
             <td>-</td>
             <td>-</td>
@@ -292,6 +329,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>-</td>
             <td>supported</td>
+            <td>supported</td>
         </tr>
         <tr>
             <td>GPIO C</td>
@@ -302,11 +340,13 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>supported</td>
             <td>supported</td>
             <td>-</td>
+            <td>supported</td>
         </tr>
         <tr>
             <td>RGB 18bit</td>
             <td>Size-S</td>
             <td>Header</td>
+            <td>-</td>
             <td>-</td>
             <td>-</td>
             <td>-</td>
@@ -322,6 +362,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>supported</td>
             <td>-</td>
             <td>-</td>
+            <td>-</td>
         </tr>
         <tr>
             <td>4 lanes to HDMI</td>
@@ -330,6 +371,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>issue (*)</td>
             <td>supported</td>
             <td>supported</td>
+            <td>-</td>
         </tr>
         <tr>
             <td rowspan=2>CSI</td>
@@ -340,6 +382,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>on request</td>
             <td>on request</td>
             <td>WIP</td>
+            <td>WIP</td>
         </tr>
         <tr>
             <td>4 lanes to Camera</td>
@@ -347,7 +390,8 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>on request</td>
             <td>on request</td>
             <td>on request</td>
-            <td>on request</td>
+            <td>WIP</td>
+            <td>WIP</td>
         </tr>
         <tr>
             <td>PCIe A</td>
@@ -358,11 +402,13 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>supported</td>
             <td>-</td>
+            <td>-</td>
         </tr>
         <tr>
             <td rowspan=4>ETH C</td>
             <td rowspan=4>Size-M</td>
             <td>100M MII</td>
+            <td>-</td>
             <td>-</td>
             <td>-</td>
             <td>-</td>
@@ -376,6 +422,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>-</td>
             <td>-</td>
+            <td>-</td>
         </tr>
         <tr>
             <td>1G RGMII</td>
@@ -384,9 +431,11 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>-</td>
             <td>-</td>
+            <td>-</td>
         </tr>
         <tr>
             <td>1G SGMII</td>
+            <td>-</td>
             <td>-</td>
             <td>-</td>
             <td>-</td>
@@ -402,6 +451,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>-</td>
             <td>supported</td>
+            <td>supported</td>
         </tr>
         <tr>
             <td>GPIO D</td>
@@ -412,10 +462,12 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>-</td>
             <td>-</td>
+            <td>supported</td>
         </tr>
         <tr>
             <td>SPI C</td>
             <td>Size-M</td>
+            <td>-</td>
             <td>-</td>
             <td>-</td>
             <td>-</td>
@@ -432,10 +484,12 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>-</td>
             <td>-</td>
+            <td>-</td>
         </tr>
         <tr>
             <td>eDP B</td>
             <td>Size-M</td>
+            <td>-</td>
             <td>-</td>
             <td>-</td>
             <td>-</td>
@@ -452,11 +506,13 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>-</td>
             <td>-</td>
+            <td>-</td>
         </tr>
         <tr>
             <td>PCIe B</td>
             <td>Size-M</td>
             <td>M.2 M-Key</td>
+            <td>-</td>
             <td>-</td>
             <td>-</td>
             <td>-</td>
@@ -472,9 +528,11 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>-</td>
             <td>-</td>
+            <td>-</td>
         </tr>
         <tr>
             <td>100M RMII</td>
+            <td>-</td>
             <td>-</td>
             <td>-</td>
             <td>-</td>
@@ -488,9 +546,11 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>-</td>
             <td>-</td>
+            <td>-</td>
         </tr>
         <tr>
             <td>1G SGMII</td>
+            <td>-</td>
             <td>-</td>
             <td>-</td>
             <td>-</td>
@@ -506,9 +566,11 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>-</td>
             <td>-</td>
+            <td>-</td>
         </tr>
         <tr>
             <td>100M RMII</td>
+            <td>-</td>
             <td>-</td>
             <td>-</td>
             <td>-</td>
@@ -522,9 +584,11 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>-</td>
             <td>-</td>
+            <td>-</td>
         </tr>
         <tr>
             <td>1G SGMII</td>
+            <td>-</td>
             <td>-</td>
             <td>-</td>
             <td>-</td>
@@ -540,6 +604,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>-</td>
             <td>-</td>
+            <td>supported-</td>
         </tr>
         <tr>
             <td>LVDS B</td>
@@ -550,6 +615,7 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>-</td>
             <td>-</td>
+            <td>supported-</td>
         </tr>
         <tr>
             <td>PCIe C</td>
@@ -560,9 +626,11 @@ Below you can find a list of currently supported functions for all iesy OSM Eval
             <td>-</td>
             <td>-</td>
             <td>-</td>
+            <td>-</td>
         </tr>
         <tr>
             <td>PCIe D</td>
+            <td>-</td>
             <td>-</td>
             <td>-</td>
             <td>-</td>
