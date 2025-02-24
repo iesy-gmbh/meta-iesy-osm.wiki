@@ -1,9 +1,9 @@
 ## Get the Source Code
 
 You can choose between different Releases of the Yocto Project. (see https://wiki.yoctoproject.org/wiki/Releases)  
-[Here](https://github.com/iesy-gmbh/meta-iesy-osm/branches/all) you can get an overview, which Releases are currently supported.
+The iesy RPX30 is currently supported in the releases dunfell (EOL) and kirkstone (EOL 4/26).
 
-In this example LTS Release `dunfell` is used. If you want to use another one of the supported Releases instead, you need to replace _dunfell_ in the commands below.
+In this example LTS Release `dunfell` is used. If you want to use another one of the supported releases instead, you need to replace _dunfell_ in the commands below.
 
 Install the `repo` utility:
 ```
