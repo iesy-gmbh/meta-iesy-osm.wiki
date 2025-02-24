@@ -1,7 +1,7 @@
 ## Introduction
 
 The Yocto Project is very well documented.  
-The first place to start is usually the [Yocto Project Documentation](https://docs.yoctoproject.org/3.1.19/) or the [All-in-one 'Mega' Manual](https://docs.yoctoproject.org/3.1.19/singleindex.html).
+The first place to start is usually the [Yocto Project Documentation](https://docs.yoctoproject.org/5.0.7/) or the [All-in-one 'Mega' Manual](https://docs.yoctoproject.org/5.0.7/singleindex.html).
 
 However, the beginning can be quite challenging and even frustrating. To make it easier to get started and get things up and running, this Wiki contains all the information you need.  
 This will help you to get into the OSM world with Yocto!
