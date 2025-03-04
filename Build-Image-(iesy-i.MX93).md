@@ -41,7 +41,7 @@ Set MACHINE variable according to the values from [[this table|home#meta-iesy-os
 $ MACHINE=iesy-imx93-eva-mi DISTRO=iesy-wayland source setup-environment build_iesy-wayland
 ```
 
-When running for the very first time, you might be notified about the NXP EULA. To use i.MX Proprietary software it is necessary to agree to these conditions. For more information about this, please read [here](http://freescale.github.io/doc/release-notes/current/#license).
+When running for the very first time, you might be notified about the NXP EULA. To use i.MX Proprietary software it is necessary to agree to these conditions. For more information about this, please read [here](https://git.yoctoproject.org/meta-freescale/tree/EULA).
 
 Running `setup-environment` for the first time will create a new Build Directory. If that has already been run previously for that particular Build Directory, it only prepares the environment, but leaves configuration untouched.  
 You can manually change that build configuration later by editing `local.conf`.
