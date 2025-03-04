@@ -4,7 +4,7 @@ Yocto BSP Layer providing support for [iesy Open Standard Module](https://www.ie
 
 ### Supported configurations
 
-| Evaluation Kit | Revision | Machine | Documentation | Status |
+| Evaluation Kit | Revision | Machine | Documentation | supported Yocto Release |
 | ------ | ------ | ------ | ------ | ------ |
 | iesy RPX30 EVA-MI | V1.01 | iesy-rpx30-eva-mi-v1 | [Quick Start Guide](https://upload.iesy.com/s/fyMaoaQtRfPoxXC), [Errata Sheet](https://upload.iesy.com/s/gSCFCQgeFAsLyeb), [User Manual](https://upload.iesy.com/s/am8B44C2WrMpxi5)| Dunfell |
 | iesy RPX30 EVA-MI | V1.02 | iesy-rpx30-eva-mi-v1 | [Quick Start Guide](https://upload.iesy.com/s/fe5RndKy8ipqR4t), [Errata Sheet](https://upload.iesy.com/s/W434jHgNi2EkREQ), [User Manual](https://upload.iesy.com/s/am8B44C2WrMpxi5) | Dunfell |
